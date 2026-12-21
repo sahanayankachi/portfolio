@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahana Yankachi - Aspiring Software Developer Portfolio">
+  <title>Sahana Yankachi | Developer Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #080d19;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0d1424;
+      border-bottom: 1px solid #1e293b;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #60a5fa;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 7vw, 65px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #60a5fa;
+    }
+
+    .hero p {
+      color: #94a3b8;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 25px 8px 0;
+      padding: 12px 25px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #3b82f6;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 75px 10%;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #60a5fa;
+      font-size: 32px;
+      margin-bottom: 25px;
+    }
+
+    section p {
+      color: #b5c1d5;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .skills, .projects {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .skill, .project-card {
+      background: #111c30;
+      border: 1px solid #263c5d;
+      border-radius: 12px;
+      padding: 22px;
+      transition: 0.3s;
+    }
+
+    .skill:hover, .project-card:hover {
+      transform: translateY(-5px);
+      border-color: #60a5fa;
+    }
+
+    .project-card {
+      width: 260px;
+      text-align: left;
+    }
+
+    .project-card h3 {
+      color: #60a5fa;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 14px;
+    }
+
+    footer {
+      background: #0d1424;
+      padding: 25px;
+      text-align: center;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Sahana.</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Hello, I'm <span>Sahana Yankachi</span></h1>
+    <p>Aspiring Software Developer | BCA Graduate</p>
+    <p>Python Full Stack & Generative AI Learner</p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a BCA graduate passionate about software development.
+      I enjoy exploring new technologies, solving problems and
+      building practical applications. I am continuously improving
+      my skills in Python, JavaScript and Full Stack Development.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="skill">Python</div>
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React.js</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">MySQL</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Personal Portfolio</h3>
+        <p>
+          A responsive personal portfolio website built using
+          HTML and CSS to showcase my skills and work.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Python Projects</h3>
+        <p>
+          Practical Python learning projects to improve
+          programming and problem-solving skills.
+        </p>
+      </div>
+      <div class="project-card">
+        <h3>Coming Soon</h3>
+        <p>
+          More interesting projects will be added as I continue
+          learning and developing applications.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p>
+      I am open to learning opportunities, collaboration
+      and entry-level software developer roles.
+    </p>
+    <a class="btn" href="https://github.com/sahanayankachi">
+      GitHub Profile
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 Sahana Yankachi | Built with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
